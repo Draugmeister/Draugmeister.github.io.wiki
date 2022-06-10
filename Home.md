@@ -14,6 +14,8 @@ Welcome to the Draugmeister.github.io wiki!
 
 ## Bakgrunnar
 
+Legg inn rett lenkjer i tabellen
+
 Skriv ferdig:
   - Soldat (skriv om)
   - Handtverkar
