@@ -8,6 +8,10 @@ Welcome to the Draugmeister.github.io wiki!
 - Eksporter til PDF
 - Test print
 
+## Driv?
+
+del av karakterlaging? enkel versjon?
+
 ## Bakgrunnar
 
 Legg inn rett lenkjer i tabellen
