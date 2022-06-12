@@ -8,6 +8,13 @@ Welcome to the Draugmeister.github.io wiki!
 - Eksporter til PDF
 - Test print
 
+### Insert for bakgrunn
+
+- Kva er handverket ditt? Korleis vart du fri etc.
+- Move for å snakka med "ditt ledd i rangstigen".
+- moves...
+- Tosidig, eller berre emblem bakpå?
+
 ## Driv?
 
 del av karakterlaging? enkel versjon?
