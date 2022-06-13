@@ -17,6 +17,8 @@ Welcome to the Draugmeister.github.io wiki!
 
 ## Inleggsark for bakgrunnar
 - Lag dei ferdig.
+  - Soldat
+  - Heimføding
 - Tosidig?
 
 ## Compendium classes
