@@ -5,40 +5,28 @@ Welcome to the Draugmeister.github.io wiki!
 
 # Karakter
 
-## Oppdater "KVen du er?
-- Skriv ferdig:
-  - Soldat (skriv om)
-  - Handtverkar
-  - Heimføding
-  - Trell
-  - Handelsreisande
-  - Prest
+## Oppdater "Kven er du?
+- Oppdater trinnlista
+- Skriv ferdig bakgrunnane
+- Legg inn driv?
+  - Utanfor bakgrunn?
 
-## Driv
-  - del av karakterlaging? enkel versjon?
-
-##Karakterhefte
+## Karakterhefte
 - Eksporter til PDF
 - Test print
 
-## Insert
-### Bakgrunn
-- Kva er handverket ditt? Korleis vart du fri etc.
-- Tosidig, eller berre emblem bakpå?
-
-### Magiske items
-
-## Kort for monster?
+## Inleggsark for bakgrunnar
+- Lag dei ferdig.
+- Tosidig?
 
 ## Compendium classes
+- Lista med nokre mogelege compendium-classar og triggers.
 
-- Lista med mogelege compendium-classar og triggers
-
+## Innleggsark for magiske gjenstandar
 
 ## Visuellt
 
-- Legg inn nokre få bilete? 
-  - ![lenka](tekst)
+- Legg inn bilete i sidemenyen?
 - Skift font til noko vagt mellomaldersk.
 
 # Seinare
