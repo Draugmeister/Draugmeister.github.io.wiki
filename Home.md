@@ -13,7 +13,7 @@ Welcome to the Draugmeister.github.io wiki!
 ### Bakgrunn
 - Kva er handverket ditt? Korleis vart du fri etc.
 - Move for å snakka med "ditt ledd i rangstigen".
-- moves...
+- moves (sjå Simple world)
 - Tosidig, eller berre emblem bakpå?
 
 ### Magiske items
