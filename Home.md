@@ -6,25 +6,27 @@ Welcome to the Draugmeister.github.io wiki!
 # Karakter
 
 ## Oppdater "Kven er du?
-- Oppdater trinnlista
-- Skriv ferdig bakgrunnane
-- Legg inn driv?
-  - Utanfor bakgrunn?
+- Skriv ferdig "to og to"
+- Ei felles lista med driv (vart for enkelt det førre)
 
 ## Karakterhefte
-- Eksporter til PDF
 - Test print
+
+- Utan trekk, med personlegdom osv. inni oppslaget?
 
 ## Inleggsark for bakgrunnar
 - Lag dei ferdig.
-  - Soldat
-  - Heimføding
-- Tosidig?
+  - [x] Soldat
+  - [x] Heimføding
 
 ## Compendium classes
 - Lista med nokre mogelege compendium-classar og triggers.
 
-## Innleggsark for magiske gjenstandar
+## Innleggsark 
+
+- Bakgrunnar
+- Hestar / følgjarar
+- Magiske gjenstandar
 
 ## Visuellt
 
